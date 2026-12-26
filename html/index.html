@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main  class="app-container">
+        <div>
+            <header class="app-header">
+            <h1>Weather Forecast</h1>
+            <form id="weather-form" class="search-form">
+            <label for="city-input" class="visually-hidden">Enter a city name</label>
+            <input type="text" id="city-input" placeholder="Search a city (e.g., Lagos, London, Tokyo)" required>
+            <button type="submit">Search</button>
+            </form>
+            </header>
+            <p id="status-message" class="status-message" role="status"></p>
+        </div>
+        <div>
+        <section id="current-weather" class="card hidden" aria-label="Current weather">
+            <h2 id="city-name"></h2>
+            <div class="current-main">
+            <span id="weather-icon" class="weather-icon" aria-hidden="true"></span>
+            <div>
+                <p id="temperature" class="temp"></p>
+                <p id="description" class="description"></p>
+            </div>
+        </div>
+        <div class="details">
+            <p>Humidity: <strong id="humidity"></strong></p>
+            <p>Wind: <strong id="wind-speed"></strong></p>
+        </div>
+        </section>
+
+        <section id="forecast-section" class="hidden" aria-label="5-day forecast">
+            <h2>5-Day Forecast</h2>
+            <div id="forecast-grid" class="forecast-grid"></div>
+        </section>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year"></span> Weather Forecast | Built by Emmanuel</p>
+        <p>Last Modified: <span id="last-modified"></span></p>
+     </footer>
+    
+</body>
+</html>
